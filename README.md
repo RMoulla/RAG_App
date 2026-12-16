@@ -2,7 +2,7 @@
 
 ## TP — Interroger le support GIA
 
-Créez une application RAG qui répond aux questions des participants à partir du support GIA du dossier `data/`. Le PDF reste dans le Codespace et les fichiers PDF sont exclus du suivi Git par défaut.
+Créez une application RAG qui répond aux questions des participants à partir du support GIA du dossier `data/`. Le [support GIA de Paris du 14 au 16 décembre 2026](data/GIA_Paris_14-16_decembre_2026.pdf) est inclus dans le dépôt.
 
 ### 1. Cadrer le besoin
 
